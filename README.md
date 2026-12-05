@@ -8,7 +8,7 @@ Become job-ready as a junior backend developer (Python), staying open to AI-rela
 ## Study structure
 1. **Main track:** Meta Back-End Developer Professional Certificate (`meta-backend/`)
 2. **Daily Python:** 20-30 minutes of practice every day (`daily-python/`)
-3. **Exploration:** a weekly block for new ideas and AI (`ai-exploration/`)
+3. **Exploration:** events, podcasts and tech topics, AI included (`exploration/`)
 
 ## Tracking
 - `weekly-log.md`: a short review every Sunday (done, stuck, next)
