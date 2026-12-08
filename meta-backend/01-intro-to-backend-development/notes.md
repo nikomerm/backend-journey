@@ -261,3 +261,18 @@ If the page doesn't exist, the first line of the response would be HTTP/1.1 404 
     username=nikos&password=1234
 
 Here the data goes in the body, not in the URL.
+
+# Summary
+
+In web communication, the browser (client) starts the exchange by requesting a page, and the web server waits for requests and sends back responses. When you type a URL and press Enter, the browser asks DNS to convert the domain name into the server's IP address, connects to that server, and sends an HTTP request. The server processes it, builds a response (HTML, CSS, JavaScript, data), and sends it back, and the browser renders it on screen. HTTP is the protocol that makes this possible: it defines the format of requests (methods like GET and POST) and responses (status codes like 200 and 404), so both sides understand each other. For a back-end developer, this cycle is the core of the job: you write the server-side code that receives the request, applies logic, works with the database, and returns the correct response.
+
+
+                                                            **Tuesday 08/12/2026**
+
+# Intro to HTML, CSS and Javascript
+
+**HTML** is like the skeleton of a web page. It creates the basic structure and content, such as text, images, buttons, or in the example, the clock numbers or video player elements.
+
+**CSS** is like the clothes and makeup for the skeleton. It styles the page by deciding how things look—colors, sizes, fonts, and where everything is placed on the screen.
+
+**JavaScript** is like the brain that makes the page smart and interactive. It updates things dynamically, like making the clock show the current time every second or letting you play and pause a video when you click a button.
