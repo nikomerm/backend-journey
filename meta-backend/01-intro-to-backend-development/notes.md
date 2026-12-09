@@ -276,3 +276,121 @@ In web communication, the browser (client) starts the exchange by requesting a p
 **CSS** is like the clothes and makeup for the skeleton. It styles the page by deciding how things look—colors, sizes, fonts, and where everything is placed on the screen.
 
 **JavaScript** is like the brain that makes the page smart and interactive. It updates things dynamically, like making the clock show the current time every second or letting you play and pause a video when you click a button.
+
+
+                                                        **Wednesday 09/12/2026**
+
+
+# Deveveloper Tools
+
+In a web browser with the dev tools we can inspect the HTML, CSS and JavaScript code. Trace HTTP requests to the web server , investigate performance issues and review security.
+
+# Frameworks and Libraries
+
+**Library:** a collection of ready-made code that you call when you need a specific job done. You control the program and use the library as a tool.
+
+Example: requests (Python) sends HTTP requests; pandas handles data; React (JavaScript) builds user interfaces.
+
+**Framework:** a ready-made structure for a whole application. It defines how the project is organized, and your code plugs into it. The framework decides when to call your code.
+
+Examples: Django and Flask (Python), Express (JavaScript), Spring (Java).
+A back-end framework typically handles routing (which URL runs which code), requests and responses, database connection, and security.
+
+**The key difference**: who is in control
+
+Library: you call the library.
+Framework: the framework calls your code. This is called inversion of control.
+
+Analogy:
+
+Library = a toolbox: you pick a tool when you need it.
+Framework = a pre-built house frame: the structure is fixed, and you fill in the rooms.
+
+Quick comparison:
+
+	                        Library	                                    Framework
+
+Scope	                  One specific job	                      Whole application structure
+Control	                       You	                              The framework
+Flexibility	                  High	                              Lower, follows its rules
+Example	                     requests	                          Django
+
+Why it matters for you: back-end developers rarely start from zero. You use a framework for the structure and libraries for extra tasks, which saves time and avoids rewriting common code.
+When you need a framework as a back-end developer:
+
+Building a web application or API: handling many URLs, requests, users, and a database.
+Working in a team: a framework gives a shared, standard structure.
+Needing security basics (login, protection against common attacks) without writing them yourself.
+Wanting to build fast instead of coding common features from scratch.
+
+When you might skip it:
+
+Small scripts or one-off tools (like your daily tasks).
+Learning the fundamentals, where writing things yourself teaches more.
+Very simple services where a framework adds more than you need.
+
+Does a framework include libraries?
+
+Both are true:
+
+Built-in parts: a framework comes with its own core tools. Django is "batteries included": it ships with a database layer, user authentication, and an admin panel. Flask is "minimal": it gives only the basics (routing, requests, responses).
+Your own choices: you can add external libraries to any framework, for example requests for calling other APIs, or a library for sending emails.
+
+Rule of thumb:
+
+Django: more included, less choosing, follows its conventions.
+Flask: less included, more freedom to pick your own libraries.
+
+Choosing a framework means accepting its structure. Choosing libraries is a separate decision you can make inside it.
+
+
+# APIs and Services
+
+API (Application Programming Interface): a set of rules that lets one program ask another program for data or actions, without knowing how the other works inside.
+Service: a program that offers a function to others, reachable through an API. The weather service is the program; its API is how you talk to it.
+Types of APIs, by who can use them:
+
+Public (open): available to any developer, sometimes with a key (e.g., weather, maps).
+Private (internal): used only inside one company.
+Partner: shared only with specific business partners.
+
+Types of APIs, by style:
+
+REST: the most common. Uses HTTP methods (GET, POST...) on URLs, usually returns JSON.
+SOAP: older, strict, uses XML. Found in banking and enterprise systems.
+GraphQL: the client asks for exactly the fields it needs, in one request.
+
+Key idea: an API is the agreed way programs talk to each other. As a back-end developer, you will both use APIs and build them. REST is the one to learn first.
+
+1. Browser API (Web API)
+
+Built into the browser. JavaScript uses it to control the browser or reach device features.
+Examples:
+DOM: read and change the page's HTML.
+Fetch: send HTTP requests to servers.
+Geolocation: get the user's location.
+localStorage: save data in the browser.
+It runs on the client side. You don't install anything.
+
+2. REST API
+
+Lets a client and a server exchange data over HTTP.
+It uses URLs for resources and HTTP methods for actions:
+GET /users → list users
+POST /users → create a user
+DELETE /users/5 → delete user 5
+Usually returns JSON.
+It is stateless: each request carries everything the server needs.
+This is the API type you will build as a back-end developer.
+
+3. Sensor-based API
+
+Gives programs access to a device's hardware sensors.
+Examples: GPS, accelerometer (movement), gyroscope (rotation), camera, microphone, light sensor.
+Used by apps like maps, fitness trackers, and games that react to tilting the phone.
+Available through the operating system (Android, iOS) and through browser APIs (e.g., Geolocation).
+
+**An API connects components (e.g., front-end to back-end) or whole systems (your app to a payment service). It defines how they talk, so neither needs to know the other's internals. "API = bridge/entry point between components.**
+
+# IDE Integrated Development Enviroment ( VScode)
+is a software for building applications.
