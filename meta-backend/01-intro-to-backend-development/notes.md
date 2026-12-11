@@ -394,3 +394,59 @@ Available through the operating system (Android, iOS) and through browser APIs (
 
 # IDE Integrated Development Enviroment ( VScode)
 is a software for building applications.
+
+
+
+                                                    **Thursday 10/12/2026**
+
+# What is Hyper Text Mark Up Language ( HTML)
+
+TML (HyperText Markup Language) is the language that describes the structure of a web page: what is a heading, a paragraph, a link, an image. It doesn't do styling (that's CSS) or behavior (that's JavaScript).
+
+**Elements and tags**
+
+html
+
+<p>Hello world</p>
+<p> is the opening tag, </p> is the closing tag (note the /).
+Together with the content between them, this is one element.
+p stands for "paragraph" and tells the browser how to treat the text.
+
+Attributes
+
+Extra info placed inside the opening tag, as name="value".
+
+html
+
+<a href="https://example.com">Click me</a>
+a = anchor (a link).
+href = "hypertext reference", the destination.
+The text between the tags is what the user sees.
+
+Basic page skeleton
+html
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <title>My page</title>
+  </head>
+  <body>
+    <h1>Welcome</h1>
+  </body>
+</html>
+<!DOCTYPE html>: tells the browser "this is modern HTML".
+<html>: wraps everything. lang helps screen readers and search engines.
+<head>: info about the page (title, metadata). Not displayed on the page itself.
+<body>: everything the user actually sees.
+
+search for **Common elements for HTML**
+
+Good habits
+
+Always close tags and nest them properly: <p><b>text</b></p>, not <p><b>text</p></b>.
+Use one <h1> per page.
+Always write alt on images.
+Indent nested elements so the code is readable.
+Comments: <!-- this is ignored by the browser -->
+
+**HTML SPECIFICATION**: The rule and structure for Elements and Tags. Is maintained by HTML Living Standard (WHATWG) = the official current standard.
