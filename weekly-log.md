@@ -16,3 +16,8 @@
 - **Stuck on:**
 - **Next week's focus:**
 - **Pivot check:**
+
+### Week 2 (14/12 - 20/12)
+- **Stuck on:**
+- **Next week's focus:**
+- **Pivot check:**

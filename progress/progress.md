@@ -7,3 +7,4 @@
 |9/12|1.5|"Module 1 Finsh, reviewd all notes , done all assignmnets, done daily Python."
 |10/12|2.0|"Module 2 Getting started with HTML & CSS, till work with Tables, assignment done, aog.html building, daily python."|
 |11/12|1.0|"Module 2 Getting started with HTML finished, daily python."|
+|14/12|3.0|"Module 2 finished, assignments done, daily python done."|
