@@ -8,3 +8,4 @@
 |10/12|2.0|"Module 2 Getting started with HTML & CSS, till work with Tables, assignment done, aog.html building, daily python."|
 |11/12|1.0|"Module 2 Getting started with HTML finished, daily python."|
 |14/12|3.0|"Module 2 finished, assignments done, daily python done."|
+|16/12|3.0|"Module 3 UI Frameworks, till "Using Bootstrap styles", daily python done."|

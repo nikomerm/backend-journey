@@ -98,3 +98,93 @@ css
 
 display: block; turns an element into a block.
 display: inline; turns it into an inline.
+
+
+                                                        **Wednesday 16/12/2026**
+# Module 3
+# UI Frameworks
+**Working with Libraries**
+
+When you deploying your app to a web server, you must include the libraries and frameworks with it, in order your app to execute when you run it.
+Often libraries and frameworks called as dependencies.
+A dependency is a piece of code (a library, package, or framework) written by someone else that your project needs in order to work.Your project depends on it. Remove it and your code breaks.
+
+**Popular UI libraries**
+
+React: the most popular. Builds UIs from reusable components. Made by Meta.
+Vue: beginner-friendly and lightweight. Easy to learn, flexible to grow with.
+Angular: a full framework by Google (not just a library). Comes with routing, forms, and more built in, so it's more structured and heavier.
+
+Quick difference
+
+React: focuses only on the UI, you add other tools as needed.
+Vue: in the middle, simple but with an official ecosystem.
+Angular: everything included, more rules to follow.
+
+Remember: all three help you build UIs from components, so you don't write everything from scratch. 
+
+Bootstrap is a CSS framework. It gives you ready-made styles and layout: buttons, navbars, forms, a grid system. It controls how things look.
+React / Vue / Angular are JavaScript UI libraries/frameworks. They control how the UI behaves: components, data, state, updating the page when something changes.
+
+# Including a library on a web page,
+
+
+CDN (link from the internet)
+
+A CDN (Content Delivery Network) hosts the library files on fast servers. You just point to them in your HTML. No install needed.
+
+Example with Bootstrap:
+
+html
+<head>
+  <!-- CSS goes in <head> -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css">
+</head>
+<body>
+  ...
+  <!-- JS goes at the end of <body> -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+
+Where each piece comes from
+
+<link rel="stylesheet" href="...">: loads a CSS file.
+<script src="...">: loads a JavaScript file.
+href / src: the address of the file.
+@5.3.3: the version, so your page doesn't break if a new version comes out.
+.min: the minified (smaller) file.
+
+
+**Remember**: CSS library goes in <head> with <link>, JavaScript library goes at the end of <body> with <script>.
+
+**Package manager**: A package manager is a tool that downloads, installs, updates, and removes libraries (packages) for your project, and keeps track of them for you.What it does: nstalls a library with one command (e.g. npm install bootstrap).
+Records it in package.json, so anyone can recreate your setup.
+Handles transitive dependencies automatically (the ones your libraries need).
+Manages versions, so updates don't break things unexpectedly.
+
+Common ones: npm (comes with Node), yarn, pnpm.
+
+# Introduction to responsive design
+
+"Responsive design is an approach where a website automatically adjusts its layout and visuals to fit different screen sizes, like laptops, tablets, and mobile phones."
+
+The three practices, with a short explanation each
+
+Flexible grids: the layout uses relative units (like %, fr, vw) instead of fixed px, so columns stretch and shrink with the screen.
+Fluid images: images scale inside their container and never overflow it. Usually done with max-width: 100%;.
+Media queries: CSS rules that apply only when a condition is met, like a certain screen width. This is how you change the layout at specific sizes.
+
+@media (max-width: 600px) {
+  /* these styles apply only on screens 600px wide or smaller */
+}
+
+Remember: responsive design = flexible grids + fluid images + media queries.
+
+
+**Fixed grid**: the content has a set width in px (e.g. a 960px container). On a bigger screen, the extra space goes into the margins on the sides. On a screen smaller than the container, it doesn't shrink, so the user has to scroll sideways. That's why it's the least responsive.Fixed grids are mostly old-style: they were common before phones, and today they're rarely used alone.
+**Fluid grid**: widths use relative units like %, so columns stretch and shrink with the screen. Very flexible, but on huge screens, lines can become too wide and hard to read.Common modern pattern: a fluid layout with a max-width so it grows but stops at a comfortable size, e.g. width: 100%; max-width: 1200px;.
+**Hybrid grid**: a mix. For example, a sidebar with a fixed width (250px) and a main area that fills the rest (1fr, or calc(100% - 250px)).Bootstrap uses a hybrid-like idea: a 12-column fluid grid inside containers that have fixed max-widths at each breakpoint.
+
+
+
