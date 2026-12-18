@@ -213,3 +213,60 @@ An alert is a colored message box to tell the user something: success, error, wa
 alert: makes the div a message box.
 alert-success: the color/meaning. Others: alert-danger (error), alert-warning, alert-info.
 role="alert": not visual. It tells screen readers to announce the message.
+
+
+
+# Introduction to REACT
+
+# Static and Dynamic Content
+
+Static vs Dynamic Content
+
+Static content consists of files like videos or images sent directly from the web server to the browser without modification.
+Dynamic content is generated on demand based on user input or other factors, such as personalized recommendations or current date-based news.
+
+Roles of Web Server and Application Server
+
+The web server handles requests and sends content to the browser; it serves static content directly.
+The application server generates dynamic content by running application logic, communicating with databases, and checking permissions.
+
+Web server vs app server
+
+Web server
+
+Receives HTTP requests from the browser.
+Serves static content directly (fast, no code needed).
+Forwards dynamic requests to the app server.
+Also handles things like HTTPS, load balancing, and compression.
+Examples: Nginx, Apache.
+
+App server
+
+Runs your application code (business logic).
+Talks to the database, builds the response (usually HTML or JSON), and sends it back.
+Examples: Node.js/Express, Django/Gunicorn, Tomcat.
+
+Performance optimization with caching
+
+**Caching** means storing a copy of a result so it doesn't need to be recomputed or re-fetched every time.
+
+Why: faster responses, less load on the servers and database, lower cost.
+
+#  The  advantages of single-page applications (SPAs)
+**Traditional Websites** : Traditional websites are multi-page applications where each user interaction loads a new full web page from the server, which can be slow and resource-intensive.This approach consumes more bandwidth and CPU time, especially for complex sites or users with limited internet connectivity.
+
+# Single Page Applications (SPA)
+An SPA loads a single HTML page initially and dynamically updates content as users interact, without reloading entire pages.
+This results in a faster, more responsive user experience by only exchanging data (often JSON) with the server and updating parts of the page.
+
+**How an SPA works**
+The server sends one HTML shell plus a JavaScript bundle on the first load.
+JavaScript then takes over: it fetches data (usually JSON via an API) and re-renders only the parts of the page that change.
+Client-side routing changes the URL and the view without a page reload (using the browser's History API).
+Examples of frameworks: React, Vue, Angular.
+    The server's job shifts from building pages to being a data API. The app server returns JSON, and the browser builds the UI.
+The HTML shell, JS and CSS are static, so they cache very well (browser cache, CDN).
+Data from the API is dynamic.
+
+# What is REACT?
+ **React** is, a popular JavaScript library used for building user interfaces, created by Meta (Facebook). Used primarily for developing single-page web applications and mobile apps via React Native.It simplifies development by allowing developers to write less code, making applications easier to maintain and test, and is often used alongside other JavaScript libraries for navigation and data handling.
