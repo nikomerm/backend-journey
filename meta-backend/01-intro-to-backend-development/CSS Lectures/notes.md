@@ -187,4 +187,29 @@ Remember: responsive design = flexible grids + fluid images + media queries.
 **Hybrid grid**: a mix. For example, a sidebar with a fixed width (250px) and a main area that fills the rest (1fr, or calc(100% - 250px)).Bootstrap uses a hybrid-like idea: a 12-column fluid grid inside containers that have fixed max-widths at each breakpoint.
 
 
+                                                          **18/12/2026**
 
+
+**Bootstrap components** to enhance a website's design and functionality.
+<div class="container">
+  <div class="row">
+    <div class="col-6">Left</div>
+    <div class="col-6">Right</div>
+  </div>
+</div>
+
+**A badge** is a small label that sits next to text, like "New", "Sale" or a notification count.
+<h2>Greek Salad <span class="badge bg-success">New</span></h2>
+badge: turns the <span> into a small rounded label.
+bg-success: the background color. Others: bg-primary (blue), bg-danger (red), bg-warning (yellow), bg-secondary (gray).
+
+**Alerts**
+
+An alert is a colored message box to tell the user something: success, error, warning.
+<div class="alert alert-success" role="alert">
+  Your order was placed!
+</div>
+
+alert: makes the div a message box.
+alert-success: the color/meaning. Others: alert-danger (error), alert-warning, alert-info.
+role="alert": not visual. It tells screen readers to announce the message.
