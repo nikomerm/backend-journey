@@ -10,3 +10,4 @@
 |14/12|3.0|"Module 2 finished, assignments done, daily python done."|
 |16/12|3.0|"Module 3 UI Frameworks, till Using Bootstrap styles, daily python done."|
 |18/12|4.0|"Module 3 UI Frameworks, started React Introduction till how React works, daily python done."|
+|20/12|3.0|"Module 4 finished first chapter and obtained the first certification Introduction to Back-End Development."|

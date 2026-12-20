@@ -62,6 +62,19 @@ When two rules conflict, the winner is decided by:
 Specificity: id (#) beats class (.) beats element
 Order: if equal, the later rule wins
 
+**Identifying selector types**
+
+# Look at the first character(s) of the selector. That tells you the type.
+
+**Selector**	             **How to recognise it**	        **Example**	               **Selects**
+Type (element)	           Plain tag name, no symbol	     div, h1, p	            All elements of that tag
+Class	                     Starts with a dot .	          .btn, .text-center	    Elements with class="..."
+ID	                       Starts with a hash #	           #bio, #more	          The element with that id
+Universal	                 An asterisk *	                 *	                    Everything
+Attribute	                 Square brackets [ ]	           [type="text"]	        Elements with that attribute
+
+
+
 # 1. What is document flow?
 
 The normal flow is how the browser places elements on the page when you add no layout CSS. It reads your HTML from top to bottom, and places each element one after another, in the order you wrote them.
@@ -270,3 +283,20 @@ Data from the API is dynamic.
 
 # What is REACT?
  **React** is, a popular JavaScript library used for building user interfaces, created by Meta (Facebook). Used primarily for developing single-page web applications and mobile apps via React Native.It simplifies development by allowing developers to write less code, making applications easier to maintain and test, and is often used alongside other JavaScript libraries for navigation and data handling.
+
+ 
+
+
+                                                        **Sunday 20/12/2026**
+
+# How React works and the Virtual DOM
+
+How React efficiently updates web pages by using a virtual DOM:
+Each React component corresponds to one HTML element displayed on the webpage.
+React builds a virtual DOM in memory that represents the browser's DOM. 
+React creates a virtual DOM, an in-memory representation of the browser's DOM, to track changes.
+When components update, React compares the new virtual DOM with the previous version and updates only the changed elements in the browser DOM, minimizing unnecessary updates.The Fiber Architecture allows React to spread DOM updates over time instead of applying all changes immediately.
+It prioritizes updates based on visibility and user interaction, updating visible elements first and deferring updates to non-visible elements to improve performance.
+
+# Why it still shows up in lectures and interviews: "How does React update the UI efficiently?" is a classic interview question. The one-sentence answer:
+ **"React keeps a virtual DOM, diffs the new version against the old one (reconciliation, powered by Fiber), and updates only what changed in the real DOM."**
