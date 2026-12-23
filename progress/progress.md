@@ -12,3 +12,4 @@
 |18/12|4.0|"Module 3 UI Frameworks, started React Introduction till how React works, daily python done."|
 |20/12|3.0|"Module 4 finished first chapter and obtained the first certification Introduction to Back-End Development."|
 |21/12|3.0|"Module 1 course intro, welcome to python programming finished."|
+|23/12|3.0|"Module 2 basic programming with python Lists, daily python done."|
