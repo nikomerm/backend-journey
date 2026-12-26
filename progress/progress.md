@@ -14,3 +14,4 @@
 |21/12|3.0|"Module 1 course intro, welcome to python programming finished."|
 |23/12|3.0|"Module 2 basic programming with python Lists, daily python done."|
 |24/12|2.0|"Module 2 Functions and Data Structures finished, daily python done."|
+|26/12|3.0|"Module 3 Programming Paradigms, algorithms, daily python done."|
